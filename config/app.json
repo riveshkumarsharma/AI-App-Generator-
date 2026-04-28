@@ -1,0 +1,27 @@
+{
+  "appName": "Pro App Generator",
+  "features": ["csv", "notifications", "i18n"],
+  "database": {
+    "tables": [
+      {
+        "name": "students",
+        "fields": [
+          { "name": "id", "type": "uuid" },
+          { "name": "name", "type": "text", "required": true },
+          { "name": "email", "type": "text" }
+        ]
+      }
+    ]
+  },
+  "ui": {
+    "pages": [
+      {
+        "name": "Dashboard",
+        "components": [
+          { "type": "form", "table": "students" },
+          { "type": "table", "table": "students" }
+        ]
+      }
+    ]
+  }
+}
